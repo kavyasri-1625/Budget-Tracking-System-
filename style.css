@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #00796b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #cfeeea;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.summary {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  min-width: 200px;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #00796b;
+}
+
+.amount {
+  font-size: 20px;
+  border: 1px dashed #aaa;
+  padding: 5px;
+  border-radius: 5px;
+  min-height: 30px;
+  background-color: #f9f9f9;
+}
+
+.transaction-area {
+  margin-top: 40px;
+}
+
+.transaction-area h2 {
+  color: #444;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background-color: #fff;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  min-height: 30px;
+}
+
+th {
+  background-color: #e0f2f1;
+  color: #00695c;
+}
+
+.note {
+  font-size: 14px;
+  color: #777;
+  margin-top: 8px;
+}
+
+.manual-calc {
+  margin-top: 20px;
+  padding: 15px;
+  border: 2px dashed #aaa;
+  border-radius: 10px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+.fake-button {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+footer {
+  background-color: #00796b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}

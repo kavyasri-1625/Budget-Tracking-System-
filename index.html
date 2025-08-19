@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rupee Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rupee Budget Tracker</h1>
+    <p class="subtitle">Track your income and expenses in ₹</p>
+  </header>
+
+  <main class="container">
+    <section class="summary">
+      <div class="card income">
+        <h3>Total Income</h3>
+        <p contenteditable="true" class="amount">₹ </p>
+      </div>
+      <div class="card expense">
+        <h3>Total Expenses</h3>
+        <p contenteditable="true" class="amount">₹ </p>
+      </div>
+      <div class="card balance">
+        <h3>Balance</h3>
+        <p contenteditable="true" class="amount">₹ </p>
+      </div>
+    </section>
+
+    <section class="transaction-area">
+      <h2>Transaction History (Optional)</h2>
+      <table contenteditable="true">
+        <thead>
+          <tr>
+            <th>Description</th>
+            <th>Type</th>
+            <th>Amount (₹)</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td></td><td></td><td>₹ </td><td></td></tr>
+          <tr><td></td><td></td><td>₹ </td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="note">🖊️ Click on the table to fill in your own transaction details.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BudgetTracker India</p>
+  </footer>
+</body>
+</html>
